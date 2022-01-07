@@ -27,7 +27,7 @@ Unlike most animals, macaws have no baby form, and cannot be bred.
 === Perching on shoulders ===
 A tamed macaw on the ground can be made to perch on its player's head by moving through the macaw. On its own, a tamed macaw can also fly to and perch on the player's head, unless it has been told to sit. A player can have one macaw on their head at a time.
 
-A macaw dismounts its player when the player ---.
+A macaw dismounts its player when the player presses shift + right click.
 
 Macaws on a head always look in the same direction that the player's head is looking.
 
